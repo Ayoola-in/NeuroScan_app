@@ -99,6 +99,14 @@ Unlike the classifier, which predicts only the tumor type, the U-Net predicts wh
      Final Visualization
 ```
 
+## Video Demo
+
+A video demo is in the assets folder - screenshot:
+```text
+├── assets/
+        ├── screenshots/
+        └── demo_video.mkv
+```
 ---
 
 ## Disclaimer
